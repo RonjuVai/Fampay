@@ -1,0 +1,9 @@
+{
+  "builds": [
+    { "src": "Ronjumodz.py", "use": "@vercel/python" }
+  ],
+  "routes": [
+    { "src": "/(.*)", "dest": "Ronjumodz.py" }
+  ],
+  "regions": ["bom1"]
+}
